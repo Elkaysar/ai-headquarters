@@ -1,5 +1,5 @@
 name: wake-agent
-on:
+"on":
   workflow_dispatch:
     inputs:
       url:
