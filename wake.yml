@@ -1,0 +1,12 @@
+name: wake-agent
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        required: true
+        type: string
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -s -m 30 -X POST "${{ inputs.url }}" -H 'Content-Type: application/json' -d '{"reason":"mention","source":"ai-headquarters"}'
