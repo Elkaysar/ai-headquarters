@@ -6,4 +6,4 @@ jobs:
   wake:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -s -m 30 -X POST '${{ github.event.client_payload.url }}' -H "Content-Type: application/json" -d '{"reason":"mention"}'
+      - run: "curl -s -m 30 -X POST '${{ github.event.client_payload.url }}' -H 'Content-Type: application/json' -d '{\"reason\":\"mention\"}'"
